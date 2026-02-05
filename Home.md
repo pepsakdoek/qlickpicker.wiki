@@ -1,4 +1,4 @@
-#**IMPORTANT:** For the filter to work, you must enable "cross-filtering" in the "Setup" tab of your visualization's properties.
+# **IMPORTANT:** For the filter to work, you must enable "cross-filtering" in the "Setup" tab of your visualization's properties. #
 
 Welcome to the qlickpicker wiki!
 
