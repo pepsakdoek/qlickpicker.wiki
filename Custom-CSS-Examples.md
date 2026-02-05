@@ -8,7 +8,7 @@ You can change the font family, size, and color for the entire component.
 
 ```css
 /* Change the font for all text in the component */
-#qlikpicker-container, #qlikpicker-header {
+.qlikpicker-container, .qlikpicker-header {
     font-family: Arial, sans-serif;
     font-size: 14px;
     color: #333333;
