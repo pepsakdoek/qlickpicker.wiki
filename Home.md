@@ -29,7 +29,7 @@ This section controls how users interact with the filter.
 
 ### Custom CSS
 
-This section allows for advanced customization of the visualization's appearance.
+This section allows for advanced customization of the visualization's appearance. See the [[Custom-CSS-Examples|Custom CSS Examples]] page for more details.
 
 *   **Add CSS Rules:** You can enter custom CSS rules here to override the default styles of the visualization. This allows for a high degree of customization to match the look and feel of your dashboard. For example, to change the background color of the selected items, you could add:
     ```css
